@@ -7,6 +7,8 @@
       {
         "preset": "conventionalcommits",
         "releaseRules": [
+          { "header": "Initial commit", "release": "patch" },
+          { "header": "Initial release", "release": "patch" },
           { "type": "docs", "scope": "README", "release": "patch" },
           { "type": "refactor", "release": "patch" }
         ]
